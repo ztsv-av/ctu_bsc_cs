@@ -72,6 +72,14 @@ Topics covered across courses include:
 - SQL Programming
 - Website Development
 
+## Thesis
+
+See all thesis files under `thesis/` repo.
+
+<p align="center">
+  <img src="images/from_thesis.png" alt="Image taken from thesis presentation" width="800">
+</p>
+
 ## DISCLAIMER
 
 This repository represents completed academic work from my time as a student. It is shared for educational and reference purposes only.
