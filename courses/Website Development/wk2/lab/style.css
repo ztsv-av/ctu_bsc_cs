@@ -1,0 +1,16 @@
+img {
+  width: 30%;
+  height: 30%;
+}
+h1, h2 {
+	background-color: Gray;
+}
+p {
+	color: green;
+}
+#para1 {
+	color: DodgerBlue;
+}
+#para2 {
+	color: Orange;
+}

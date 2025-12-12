@@ -1,0 +1,79 @@
+.kingcobra { 
+	background: url(kingcobra.jpg) no-repeat center center fixed; 
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+	text-align: center;
+	padding: 10px;
+}
+
+.blackmamba { 
+	background: url(blackmamba.jpg) no-repeat center center fixed; 
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+	text-align: center;
+	padding: 10px;
+}
+
+.rattlesnake { 
+	background: url(rattlesnake.jpg) no-repeat center center fixed;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+	text-align: center;
+	padding: 10px;
+}
+
+header {
+	position: relative;
+	top: 10px;
+	left: 5%;
+	width: 20%;
+	border: 3px solid #ccffcc;
+}
+
+nav {
+	position: relative;
+	top: -130px;
+	left: 55%;
+	width: 45%;
+	border: 3px solid #ccffcc;
+}
+
+main {
+	position: relative;
+	top: 25%;
+	left: 10%;
+	width: 80%;
+	border: 3px solid #ccffcc;
+}
+
+article {
+	position: relative;
+	display: inline-block;
+	top: 25px;
+	left: 8%;
+	width: 42%;
+	border: 3px solid #ccffcc;
+}
+
+.art2 {
+	position: relative;
+	display: inline-block;
+	top: 25px;
+	width: 42%;
+	border: 3px solid #ccffcc;
+}
+
+footer {
+	position: relative;
+	top: 220px;
+	width: 100%;
+	height: 140px;
+	background-color:#0d0d0d;
+	border: 3px solid #ccffcc;
+}

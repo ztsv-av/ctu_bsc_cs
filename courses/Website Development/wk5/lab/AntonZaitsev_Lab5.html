@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<link rel = "stylesheet" type = "text/css" href = "styles.css">
+
+<title>Lab5</title>
+
+<style>
+
+th, td {
+	padding: 15px;
+	border-bottom: 2px solid #ddd;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+table tr:nth-child(even) {
+	background-color: #ccffcc;
+}
+
+table tr:nth-child(odd) {
+	background-color: #b3ffb3;
+}
+
+th {
+	color: white;
+	background-color: black;
+	font-family: courier;
+	font-size: 200%;
+}
+
+td {
+	color: black;
+	font-family: courier;
+	font-size: 200%;
+	text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0));
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<center><h1 style="color: white; background-color: black; font-family: courier; font-size: 300%;">Repairs Report</h1></center>
+
+<form action="mailto:youraddr@domain.tld" method="GET" style="background-color: white; background: rgba(0,0,0, 0.7); font-family: courier; font-size: 150%; color: white;">
+
+<br>
+<br>
+First Name: <input type="text" name="fname">
+<br>
+
+<br>
+Last Name: <input type="text" name="lname">
+<br>
+
+<br>
+Type of Car:
+		 <input type="radio" name="car" value="Car">Car
+		 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		 <input type="radio" name="car" value="Truck">Truck
+<br>
+
+<br>
+What is the brand of your car/truck?
+<br>
+Car:
+<select name="carbrand">
+<option value="carother">Other</option>
+<option value="carbmw">BMW</option>
+<option value="caraudi">Audi</option>
+</select>
+Truck:
+<select name="truckbrand">
+<option value="truckother">Other</option>
+<option value="trucktoyota">Toyota</option>
+<option value="truckgmc">GMC</option>
+</select>
+<br>
+
+<br>
+What do you need to fix?
+<br>
+<input type="checkbox" name="fix1" value="Radio">Brake Pads
+<br>
+<input type="checkbox" name="fix2" value="TV">Engine
+<br>
+<input type="checkbox" name="fix4" value="Other">Other
+<br>
+
+<br>
+Do you have any comments regarding repairs?
+<br>
+<textarea name="comments" rows="15" cols="100"></textarea>
+<br>
+
+<br>
+<input type="submit" value="Submit" style="font-family: courier; font-size: 150%;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="reset" value="Reset" style="font-family: courier; font-size: 150%;">
+
+<br>
+<br>
+<br>
+<br>
+
+<table>
+	<caption style="color: white; background-color: black; font-family: courier; font-size: 200%;"><b>PRICE/HOURS TABLE</b></caption>
+	<tr>
+		<th>PART</th>
+		<th>HOURS OF WORK</th>
+		<th colspan=2>PRICE</th>
+	</tr>
+	<tr>
+		<td>Brake Pads</td>
+		<td>2-3</td>
+		<td>Car: 100$</td>
+		<td>Truck: 150$</td>
+	</tr>
+	<tr>
+		<td>Engine</td>
+		<td>5-6</td>
+		<td>Car: 800$</td>
+		<td>Truck: 1000$</td>
+	</tr>
+</table>
+
+</form>
+
+
+</body>
+
+
+</html>

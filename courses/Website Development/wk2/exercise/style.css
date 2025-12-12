@@ -1,0 +1,8 @@
+p {
+	font-size: 20px;
+	color: red;
+}
+hr {
+	border: 5px solid orange;
+	border-radius: 3px
+}

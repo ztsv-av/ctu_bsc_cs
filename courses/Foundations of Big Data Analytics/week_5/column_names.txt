@@ -1,0 +1,31 @@
+population                                                                                                                                                                                        -0.180696
+current lack of health insurance                                                                                                                                                                  -0.103587
+arthritis                                                                                                                                                                                          0.751502
+binge drinking                                                                                                                                                                                    -0.393217
+high blood pressure                                                                                                                                                                                0.431078
+taking medicine for high blood pressure control                                                                                                                                                    0.313424
+cancer (excluding skin cancer)                                                                                                                                                                     0.500919
+current asthma                                                                                                                                                                                     0.657606
+cervical cancer screening                                                                                                                                                                         -0.146062
+coronary heart disease                                                                                                                                                                             0.563347
+visits to doctor for routine checkup within the past year                                                                                                                                          0.353194
+cholesterol screening                                                                                                                                                                              0.155131
+fecal occult blood test, sigmoidoscopy, or colonoscopy                                                                                                                                             0.023877
+chronic obstructive pulmonary disease                                                                                                                                                              0.713600
+older adult men aged >=65 years who are up to date on a core set of clinical preventive services: Flu shot past year, PPV shot ever, Colorectal cancer screening,                                  0.108443
+older adult women aged >=65 years who are up to date on a core set of clinical preventive services: Flu shot past year, PPV shot ever, Colorectal cancer screening, and Mammogram past 2 years,   -0.007884
+current smoking                                                                                                                                                                                    0.641579
+visits to dentist or dental clinic                                                                                                                                                                -0.385979
+depression                                                                                                                                                                                         1.000000
+diagnosed diabetes                                                                                                                                                                                 0.198746
+fair or poor health                                                                                                                                                                                0.393445
+high cholesterol                                                                                                                                                                                   0.506628
+chronic kidney disease                                                                                                                                                                             0.215821
+no leisure-time physical activity                                                                                                                                                                  0.315288
+mammography use                                                                                                                                                                                   -0.124385
+mental health not good for >=14 days                                                                                                                                                               0.759987
+obesity                                                                                                                                                                                            0.294291
+physical health not good for >=14 days                                                                                                                                                             0.610241
+sleeping less than 7 hours                                                                                                                                                                         0.505343
+stroke                                                                                                                                                                                             0.354519
+all teeth lost          

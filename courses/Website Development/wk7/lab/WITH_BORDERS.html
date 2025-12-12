@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<link rel = "stylesheet" type = "text/css" href = "STYLE_WITHBORDER.css">
+
+<title>Lab7</title>
+
+<style>
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+
+.header {
+	color: white;
+	font-family: courier;
+	font-size: 175%;
+	text-shadow: 1px 1px 2px green;
+	display:inline;
+	white-space:nowrap;
+	text-align: center;
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	-ms-transform: translateY(-50%);
+	transform: translateY(-50%);
+}
+
+.description {
+	text-shadow: 1px 1px 2px black;
+	background: rgba(13, 13, 13, 0.7);
+	color: white;
+	font-family: courier;
+	font-size: 150%;
+}
+
+.aside {
+	color: white;
+	font-family: courier;
+	font-size:120%;
+}
+
+.aside ul li {
+	list-style-type: none;
+	display: inline-block;
+	margin-right:12px;
+    text-align: center;
+}
+
+.aside ul li a {
+	text-decoration: none;
+    width: 50%;
+    height: 50%;
+    color: #f2f2f2;
+    font-family: courier;
+}
+
+.aside ul li a:hover {
+    color: #ffffff;
+	background-color:#404040;
+}
+
+.art {
+	text-shadow: 1px 1px 2px black;
+	background: rgba(13, 13, 13, 0.9);
+	color: white;
+	font-family: courier;
+	font-size: 150%;
+}
+
+.logo {
+	width:35%;
+	height:35%;
+	display:inline;
+}
+
+.nav ul li {
+	list-style-type: none;
+	display: inline-block;
+    width: 30%;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    text-rendering: geometricPrecision;
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    line-height: 50px;
+    color: #f2f2f2;
+    font-family: courier;
+    font-size: 150%;
+    transition: transform .2s cubic-bezier(0.55, 0, 0.55, 0.2) , color .3s cubic-bezier(0.55, 0, 0.55, 0.2);
+	transform-origin: 50% 75%;
+}
+
+.nav ul li a:hover {
+	text-decoration: underline;
+    color: #ffffff;
+    transform: scale(1.19);
+}
+
+.art a {
+    text-decoration: none;
+    text-rendering: geometricPrecision;
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    font-family: courier;
+    font-size: 80%;
+    transition: transform .2s cubic-bezier(0.55, 0, 0.55, 0.2) , color .3s cubic-bezier(0.55, 0, 0.55, 0.2);
+	transform-origin: 50% 75%;
+}
+
+.art a:hover {
+	text-decoration: underline;
+    color: #ffffff;
+    transform: scale(1.19);
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(204, 255, 204, 0), rgba(204, 255, 204, 0.75), rgba(204, 255, 204, 0));
+}
+
+#hrfooter {
+	border: 0;
+    height: 0;
+    border-top: 1px solid rgba(204, 255, 204, 0.1);
+    border-bottom: 1px solid rgba(204, 255, 204, 0.3);
+}
+
+#hrart {
+    overflow: visible;
+    padding: 0;
+    border: none;
+    border-top: medium double #333;
+    color: #333;
+    text-align: center;
+}
+
+#hrart:after {
+    content: "§";
+	color: #ccffcc;
+    display: inline-block;
+    position: relative;
+    top: -0.7em;
+    font-size: 1em;
+    padding: 0 0.25em;
+    background: transparent;
+}
+
+#pfooter {
+	margin: auto;
+	padding-top: 10px;
+	text-shadow: 1px 1px 2px black;
+	color: white;
+	font-family: courier;
+	font-size: 75%;
+}
+
+#arrow {
+    text-rendering: geometricPrecision;
+	color:white;
+	vertical-align: top;
+	width:50px;
+	height:50px;
+	margin-right:10px;
+    transition: transform .2s cubic-bezier(0.55, 0, 0.55, 0.2) , color .3s cubic-bezier(0.55, 0, 0.55, 0.2);
+	transform-origin: 50% 75%;
+}
+
+#arrow:hover {
+    transform: scale(1.19);
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<header style="white-space:nowrap" id="top">
+	<img class="logo" src="snakelogo.jpg">
+	<div class="header"><h1>SNAKES!</h1></div>
+</header>
+
+<nav><center><div class="nav"><ul>
+	<li><a href="#kobra">KING KOBRA</a></li>
+    <li><a href="#mamba">BLACK MAMBA</a></li>
+    <li><a href="#rattle">RATTLESNAKE</a></li>
+	<hr>
+</ul></div></center></nav>
+
+<main>
+<div class="kingcobra" id="kobra">
+	<div class="description">
+		<h1>KING KOBRA</h1>
+		<p>
+			The <b>king cobra</b> is the world's longest venomous snake. Adults typically measure 10.4 to 13.1 feet in length, but one individual measured 19.2 feet. King cobras are dimorphic in size with males larger than females (the reverse of most snake species). The average adult of either sex weighs about 13 pounds, with the heaviest recorded individual weighing 28 pounds.
+
+			The snake is brown or deep olive green with black and either yellow or white crossbands. Its belly is cream-colored or yellow. King cobras can be distinguished from true cobras by its two large scales on the top back of the head and chevron neck stripes instead of "eyes."
+		</p>
+	</div>
+</div>
+<div class="blackmamba" id="mamba">
+	<div class="description">
+		<h1>BLACK MAMBA</h1>
+		<p>
+		<b>Black mamba</b> snakes (Dendroaspis polylepis) are also known as the Black-mouthed mamba, Southern brown mamba or Swart mamba and they are some of the most venomous snakes in the world. The Black Mamba snake is the largest venomous snake in Africa and the second largest venomous snake in the world, the only other snake larger is the King Cobra.
+
+		Adult Black mamba snakes have an average length of 2.5 metres (8.2 feet) and a maximum length of 4.5 metres (14 feet). The Black mamba snake receives its name from the black colouration inside of its mouth, rather than their skin colour which is a grey to olive tone. The Black mamba snake is the fastest moving snake in the world, capable of moving up to 20 kilometres per hour (12.5 miles per hour). However it uses this speed to escape danger, rather than catch prey.
+		</p>
+	</div>
+</div>
+<div class="rattlesnake" id="rattle">
+	<div class="description">
+		<h1>RATTLESNAKE</h1>
+		<p>
+			The <b>Rattlesnake</b> is one of the most common ones you will find out there. The rattle area of this snake will only start to make noise after the first shedding of the skin. Each time that the snake goes through that process they will add more rattle to it. You can tell the age of the Rattlesnake due to the length of that area. During rainy weather though the rattle can get wet and then it won’t give any noise for a warning.
+
+			The colors and the sizes will depend on the location of the Rattlesnake as well as what it eats. They often blend in well in coloration to fit in with their surroundings. They can range in size from very small to a couple of feet in length. They can strike extremely fast.
+		</p>
+	</div>
+</div>
+</main>
+
+
+<article><div class="art">
+<center><h1 style="text-shadow: 1px 1px 2px green;">SNAKE NEWS <a href="https://www.nationalgeographic.com/animals/2019/11/jumping-flying-snakes-australia-evolution/" target="_blank" style="color: inherit;">*CLICK ME*</a></h1></center>
+<hr id="hrart">
+<center><h4>These snakes CAN JUMP - and scientists want to know why</h4></center>
+<hr id="hrart">
+<img src="treesnake.jpg" align="left" style="width:400px; height: 350px; margin-right:15px; margin-left:15px;">
+<p style="margin: 15px; padding-bottom: 10px;">For animals with no arms or legs, tree-dwelling snakes sure can get around. Many species hoist themselves from branch to branch using what’s known as a “bridging” behavior: The reptile will extend the front half of its body out into the air, like a cantilever, until it makes contact with something large enough to support its weight.</p>
+</div></article>
+
+<article class="art2"><div class="art">
+<center><h1 style="text-shadow: 1px 1px 2px green;">MORE SNAKE NEWS <a href="https://www.nationalgeographic.com/animals/2018/12/new-snake-species-found-in-serpents-stomach/" target="_blank" style="color: inherit;">*CLICK ME*</a></h1></center>
+<hr id="hrart">
+<center><h4>NEW snake SPECIES discovered in another snake’s belly</h4></center>
+<hr id="hrart">
+<img src="coralsnake.jpg" align="right" style="width:300px; height: 200px; margin-right:15px; margin-left:15px;">
+<p style="margin: 15px; padding-bottom: 10px;">SCIENTISTS HAVE DISCOVERED a species of snake unlike any seen before, but this special serpent wasn't found sliding through its forested habitat in tropical Mexico. The newfound animal made its scientific debut in a more unconventional place: inside another snake’s belly.
+Newly described in a recent paper in the Journal of Herpetology, the creature has been dubbed Cenaspis aenigma, which translates to “mysterious dinner snake.” The name derives from the Latin cena (dinner), aspis (a snake variety), and enigma.</p>
+</div></article>
+
+<footer>
+<hr id="hrfooter">
+<a href="#top"><img src="arrowup.jpg" align="right" id="arrow"></a>
+<center><div class="aside"><ul>
+	<p style="font-size:80%">If you want to learn more about snakes, please visit these resources: </p>
+    <li><a href="https://www.nationalgeographic.com/animals/reptiles/k/king-cobra/" target="_blank">KING KOBRA</a></li>
+    <li><a href="https://www.nationalgeographic.com/animals/reptiles/b/black-mamba/" target="_blank">BLACK MAMBA</a></li>
+    <li><a href="https://www.livescience.com/43683-rattlesnake.html" target="_blank">RATTLESNAKE</a></li>
+</ul></div></center>
+<center><div id="pfooter"><p>Copyright © 2019 Snakes, LLC. All rights reserved.</p></div></center>
+</footer>
+
+
+</body>
+
+
+</html>

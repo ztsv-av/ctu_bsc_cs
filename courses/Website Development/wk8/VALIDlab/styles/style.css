@@ -1,0 +1,494 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    background-image: linear-gradient(to right, #a18cd1 0%, #fbc2eb 100%);
+}
+
+#cbody {
+    height: 100vh;
+    background-image: linear-gradient(to right, #f78ca0 0%, #f9748f 19%, #fd868c 60%, #fe9a8b 100%);
+}
+
+#abody {
+    height: 100vh;
+    background-image: linear-gradient(-225deg, #B6CEE8 0%, #F578DC 100%);
+}
+
+nav {
+    height: 5vh;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    width: 50%;
+    height: 100%;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: auto;
+}
+
+@media screen and (max-width: 4000px){
+    nav {
+        position: relative;
+    }
+
+    .hamburger {
+        position: absolute;
+        cursor: pointer;
+        height: 80%;
+        right: 5%;
+        top: 50%;
+        z-index: 5;
+    }
+
+
+    .nav-links{
+        position: fixed;
+        background-image: linear-gradient(to left, #30cfd0 0%, #330867 80%);
+        height: 100vh;
+        width: 100%;
+        padding-left: 52%;
+        flex-direction: column;
+        clip-path: circle(100px at 100% -15%);
+        -webkit-clip-path: circle(100px at 100% -15%);
+        transition: all 1s ease-out;
+        pointer-events: none;
+        z-index: 4;
+        opacity: 0.95;
+    }
+
+    #cnav-links {
+        background-image: linear-gradient(to right, #ff0844 50%, #ffb199 100%);
+    }
+
+    #anav-links {
+        background-image: linear-gradient(to right, #231557 30%, #44107A 60%, #FF1361 80%, #FFF800 100%);
+    }
+
+    .nav-links.open{
+        clip-path: circle(1200px at 100% -15%);
+        -webkit-clip-path: circle(1200px at 100% -15%); 
+        pointer-events: all; 
+    }
+
+    .nav-links li{
+        opacity: 0;
+    }
+
+    .nav-links li a{
+        color: white;
+        font-size: 47px;
+        text-rendering: geometricPrecision;
+        display: block;
+        transition: transform .2s cubic-bezier(0.55, 0, 0.55, 0.2) , color .3s cubic-bezier(0.55, 0, 0.55, 0.2);
+	    transform-origin: 50% 75%;
+    }
+
+    .nav-links li a:hover {
+        text-decoration: underline;
+        transform: scale(1.05);
+    }
+
+    .nav-links li:nth-child(1){
+        transition: all 0.5s ease 0.2s;
+    }
+    .nav-links li:nth-child(2){
+        transition: all 0.5s ease 0.4s;
+    }
+    .nav-links li:nth-child(3){
+        transition: all 0.5s ease 0.6s;
+    }
+
+    li.fade{
+        opacity: 1;
+    }
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to right, #30cfd0 0%, #330867 100%);
+    z-index: -1;
+}
+
+#cslider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to left, #ff0844 0%, #ffb199 100%);
+    z-index: -1;
+}
+
+#aslider {
+    background-image: linear-gradient(to left, #231557 0%, #44107A 29%, #FF1361 67%, #FFF800 100%);
+}
+
+
+section {
+    width:100%;
+    display: flex;
+    height: 80vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.isection {
+    width:100%;
+    display: flex;
+    height: 40vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero {
+    height: 70%;
+    width: 70%;
+    position: relative;
+}
+
+.hero img {
+    width: 60%;
+    height: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+iframe {
+    width: 40%;
+    height: 33vh;
+    margin-top: 30px;
+    border: 10px double #30cfd0;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.hero::after {
+    content: "";
+    background: black;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0.3;
+    left: 0;
+    top: 0;
+}
+
+.footer {
+    position: absolute;
+    height: 8vh;
+    bottom: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    background-color: rgb(19, 18, 18);
+}
+
+.pfooter {
+    font-size: 100%;
+	text-shadow: 1px 1px 2px black;
+	color: white;
+}
+
+/* Contact page */
+
+#insta {
+    display: inline-block;
+    width: 33%;
+    height: 25%;
+    margin-top: 40px;
+}
+
+#twit {
+    display: inline-block;
+    width: 33%;
+    height: 25%;
+    margin-top: 40px;
+}
+
+#face {
+    display: inline-block;
+    width: 33%;
+    height: 25%;
+    margin-top: 40px;
+}
+
+.cheadline {
+    position: relative;
+    margin-top: 9%;
+    text-align: center;
+    font-size: 400%;
+    transform: translate(-20%, -70%);
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    z-index: 3;
+}
+
+.cheadline5 {
+    position: relative;
+    text-align: center;
+    font-size: 200%;
+    transform: translate(-20%, -70%);
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    z-index: 3;
+}
+
+/* Contact page */
+
+/* About page */
+
+#aimg {
+    width: 100%;
+    height: 60%;
+}
+
+
+.aheadline {
+    position: relative;
+    margin-top: 7%;
+    text-align: center;
+    font-size: 300%;
+    transform: translate(-20%, -70%);
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    z-index: 3;
+}
+
+.ap {
+    position: relative;
+    text-align: center;
+    font-size: 150%;
+    transform: translate(-20%, -70%);
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    z-index: 3;
+}
+
+
+/* About page */
+
+/* BUTTONS */
+.open-button {
+    position: absolute;
+    background-color: rgb(19, 18, 18);
+    color: white;
+    padding: 16px 20px;
+    border: none;
+    cursor: pointer;
+    bottom: 10vh;
+    right: 15px;
+    width: 280px;
+    font-size: 110%;
+  }
+  
+  /* Set a style for the submit button */
+  .form-container .btn {
+    background-color: #30cfd0;
+    color: white;
+    padding: 16px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom:10px;
+    font-size: 110%;
+    text-rendering: geometricPrecision;
+    transition: transform .2s cubic-bezier(0.55, 0, 0.55, 0.2) , color .3s cubic-bezier(0.55, 0, 0.55, 0.2);
+    transform-origin: 50% 75%;
+  }
+    
+  /* Add a background color to the cancel button */
+  .form-container .cancel {
+    background-color: rgb(19, 18, 18);
+    font-size: 110%;
+  }
+    
+
+  /* BUTTONS */
+  
+  /* POPUP FORM */
+  .form-popup {
+    position: absolute;
+    display: none;
+    bottom: 0px;
+    right: 15px;
+    z-index: 3;
+    border: 3px solid #4c89ada4;
+    border-bottom: none;
+    -webkit-animation: fadeIn 0.5s;
+    animation: fadeIn 0.5s;
+    }
+  
+    /* Add animation (fade in the popup) */
+  @-webkit-keyframes fadeIn {
+    from {opacity: 0;} 
+    to {opacity: 1;}
+  }
+  
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  
+  .form-container {
+    position: relative;
+    width: 400px;
+    padding: 10px;
+    background-color: white;
+    overflow: hidden;
+  }
+  /* POPUP FORM */
+  
+  /* INPUT FORM */
+  .form {
+    width: 100%;
+    position: relative;
+    height: 60px;
+    overflow: hidden;
+    font-size: 18px;
+    bottom: -5px;
+  }
+    
+  .form input {
+    width: 100%;
+    height: 100%;
+    color: #595f6e;
+    padding-top: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+    
+  .form label {
+    position: absolute;
+    bottom: 0px;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    border-bottom: 1px solid black;
+  }
+    
+  .form label::after {
+    content: "";
+    position: absolute;
+    left: 0px;
+    bottom: -1px;
+    height: 100%;
+    width: 100%;
+    border-bottom: 3px solid #30cfd0;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+    
+  .content-name {
+    position: absolute;
+    bottom: 5px;
+    left: 0px;
+    transition: all 0.3s ease;
+  }
+    
+  .form input:focus + .label-name .content-name,
+  .form input:valid + .label-name .content-name {
+    transform: translateY(-150%);
+    font-size: 16px;
+    color: #30cfd0;
+  }
+    
+  .form input:focus + .label-name::after,
+  .form input:valid + .label-name::after {
+    transform: translateX(0%);
+  }
+  /* INPUT FORM */
+  
+  /* PARAGRAPH */
+  .infoHeading {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: normal;
+  }
+  /* PARAGRAPH */
+  
+  /* RADIO BUTTON */
+  /* The container */
+  .radio {
+    font-size: 18px;
+  }
+  
+  .container {
+    display: inline-block;
+    position: relative;
+    padding-left: 38px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+    
+  /* Hide the browser's default radio button */
+  .container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+  }
+    
+  /* Create a custom radio button */
+  .checkmark {
+    position: absolute;
+    top: 0;
+    left: 15px;
+    height: 16px;
+    width: 16px;
+    background-color: #eee;
+    border-radius: 50%;
+  }
+    
+  /* On mouse-over, add a grey background color */
+  .container:hover input ~ .checkmark {
+    background-color: #868c9c;
+  }
+    
+  /* When the radio button is checked, add a blue background */
+  .container input:checked ~ .checkmark {
+    background-color: #30cfd0;
+  }
+    
+  /* Create the indicator (the dot/circle - hidden when not checked) */
+  .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+    
+  /* Show the indicator (dot/circle) when checked */
+  .container input:checked ~ .checkmark:after {
+    display: block;
+  }
+    
+  /* Style the indicator (dot/circle) */
+  .container .checkmark:after {
+    top: 5px;
+    left: 5px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: white;
+  }
+  /* RADIO BUTTON */

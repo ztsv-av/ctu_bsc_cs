@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<title>wk8exercise</title>
+
+<style>
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+<script>
+function light(sw) { var pic
+	if (sw == 0) {
+		pic = "off.jpg"
+	}
+	else {
+		pic = "on.jpg"
+	}
+	
+	document.getElementById('myImage').src = pic;
+}
+</script>
+
+<iframe width="420" height="345" src="https://www.youtube.com/embed/tgbNymZ7vqY">
+</iframe>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p id="demo">JavaScript can change HTML content.</p>
+
+<button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
+
+
+<img id="myImage" src="off.jpg" width="100" height="180">
+
+<p>
+	<button type="button" onclick="light(1)">Light On</button>
+	<button type="button" onclick="light(0)">Light Off</button>
+</p>
+
+</body>
+
+
+</html>

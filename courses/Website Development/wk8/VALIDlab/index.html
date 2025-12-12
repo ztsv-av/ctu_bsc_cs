@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Lab8</title>
+</head>
+<body>
+    <button class="open-button" onclick="openForm()">Want to Help?</button>
+    <div class="form-popup" id="myForm">
+        <form class="form-container">
+            <h3>
+                <center>Fill Out This Form and We Will Contact You As Soon As Possible!</center>
+            </h3>
+            <h4 class="infoHeading">
+                <center>General Information</center>
+            </h4>
+            <div class="form">
+                <input type="text" name="name" autocomplete="off" required />
+                <label for="name" class="label-name">
+                    <span class="content-name">First Name</span>
+                </label>
+            </div>
+            <br>
+            <div class="form">
+                <input type="text" name="name" autocomplete="off" required />
+                <label for="name" class="label-name">
+                    <span class="content-name">Last Name</span>
+                </label>
+            </div>
+            <br><br><br>
+            <div class="radio">
+                Gender:
+                <label class="container">Male
+                    <input type="radio" checked="checked" name="radio">
+                    <span class="checkmark"></span>
+                </label>
+                <label class="container">Female
+                    <input type="radio" name="radio">
+                    <span class="checkmark"></span>
+                </label>
+                <label class="container">Other
+                    <input type="radio" name="radio">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <h4 class="infoHeading">
+                <center>Contact Information</center>
+            </h4>
+            <div class="form">
+                <input type="text" name="name" autocomplete="off" required />
+                <label for="name" class="label-name">
+                    <span class="content-name">Phone Number</span>
+                </label>
+            </div>
+            <br>
+            <div class="form">
+                <input type="text" name="name" autocomplete="off" required />
+                <label for="name" class="label-name">
+                    <span class="content-name">Email</span>
+                </label>
+            </div>
+            <br>
+
+            <button type="submit" class="btn">Submit</button>
+            <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+        </form>
+    </div>
+    <header>
+        <nav class="nav">
+            <img class="hamburger" src="./img/hamburgerwhite.svg" alt="hamburger">
+            <ul class="nav-links">
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="isection">
+            <div class="hero">
+                <img src="./img/home.png" alt="">
+            </div>
+        </section>
+        <iframe class="iframe" src="https://www.youtube.com/embed/Mqd5AvXs1uc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </header>
+
+    <div class="slider"></div>
+
+    <footer class="footer">
+        <p class="pfooter">Copyright © 2019 Antoni Peperoni, LLC. All rights reserved.</p>
+      </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TimelineMax.min.js" integrity="sha256-fIkQKQryItPqpaWZbtwG25Jp2p5ujqo/NwJrfqAB+Qk=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js" integrity="sha256-lPE3wjN2a7ABWHbGz7+MKBJaykyzqCbU96BJWjio86U=" crossorigin="anonymous"></script>
+    <script src="./scripts/index.js"></script>
+    <script>
+        function openForm() {
+            document.getElementById("myForm").style.display = "block";
+        }
+
+        function closeForm() {
+            document.getElementById("myForm").style.display = "none";
+        }
+    </script>
+</body>
+</html>
